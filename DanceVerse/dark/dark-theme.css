@@ -1,0 +1,88 @@
+/* Dark theme page variant — CSS only, no JavaScript. */
+.site {
+  --bg: #141b1b;
+  --surface: #202b2a;
+  --surface2: #293735;
+  --text: #f5f4ee;
+  --muted: #c2cfca;
+  --line: rgba(224, 241, 232, .17);
+  --accent: #f0a07e;
+  --accent2: #91d2bb;
+  --shadow: 0 22px 60px rgba(0, 0, 0, .38);
+  --hero: #263633;
+  background:
+    radial-gradient(ellipse at 10% 7%, rgba(112, 74, 103, .34), transparent 32%),
+    radial-gradient(ellipse at 90% 20%, rgba(48, 112, 98, .32), transparent 35%),
+    radial-gradient(ellipse at 55% 95%, rgba(111, 79, 58, .20), transparent 40%),
+    var(--bg);
+}
+
+/* High contrast text across all dark-theme pages and cards. */
+.site,
+.site h1, .site h2, .site h3, .site h4,
+.site .brand, .site .steps h3, .site .lesson h3,
+.site .resource-card h3, .site .video-feature h3,
+.site .spotlight h2, .site .story-panel h2 {
+  color: var(--text);
+}
+.site .nav nav,
+.site .lead,
+.site .hero-note,
+.site .text-link,
+.site .lesson p,
+.site .story-panel p,
+.site .steps p,
+.site .spotlight p:not(.eyebrow),
+.site .video-intro,
+.site .video-feature p,
+.site .learning-note,
+.site .resource-card p,
+.site footer,
+.site .muted,
+.site .login-card > label,
+.site .contact-card > label,
+.site .remember,
+.site .signup-line,
+.site .tip p {
+  color: #c2cfca;
+}
+.site .eyebrow,
+.site .lesson-icon,
+.site .video-tag,
+.site .resource-link,
+.site .resource-card a,
+.site .lesson a,
+.site .form-row a,
+.site .signup-line a {
+  color: #f0a07e;
+}
+.site .theme-switch,
+.site .ghost {
+  color: #f5f4ee;
+  background: #263432;
+  border-color: rgba(224, 241, 232, .24);
+}
+.site input:not([type=checkbox]),
+.site textarea {
+  color: #f5f4ee;
+  background: #172321;
+  border-color: rgba(224, 241, 232, .25);
+}
+.site input::placeholder,
+.site textarea::placeholder { color: #aebdb7; opacity: 1; }
+.site input:focus,
+.site textarea:focus { border-color: #91d2bb; box-shadow: 0 0 0 3px rgba(145, 210, 187, .13); }
+.site .lesson,
+.site .spotlight,
+.site .story-panel,
+.site .login-card,
+.site .contact-card,
+.site .video-feature,
+.site .resource-card {
+  background-color: var(--surface);
+  border-color: var(--line);
+}
+.site .tip,
+.site .learning-note { background-color: var(--surface2); border-color: var(--line); }
+.site .feature-band { box-shadow: 0 25px 70px rgba(0, 0, 0, .28); }
+.site .primary { background: linear-gradient(110deg, #b95f50, #d98768); }
